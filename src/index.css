@@ -1,0 +1,25 @@
+
+@import "tailwindcss";
+
+
+body {
+            font-family: 'Inter', sans-serif;
+            
+        }
+        .glass {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .bg-grid {
+            background-size: 40px 40px;
+            background-image: radial-gradient(circle, #9942f01a 1px, transparent 1px);
+        }
+        .code-float {
+            font-family: monospace;
+            user-select: none;
+            pointer-events: none;
+        }
+
+        
