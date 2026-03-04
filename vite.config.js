@@ -9,4 +9,9 @@ export default defineConfig({
     tailwindcss(),
 
   ],
+  server: {
+    watch: {
+      usePolling: true, // Força a verificação constante de mudanças
+    },
+  },
 })
